@@ -1,0 +1,4 @@
+node_modules/
+logs/
+data/threads.json
+.DS_Store

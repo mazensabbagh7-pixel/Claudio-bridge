@@ -1,0 +1,31 @@
+{
+  "name": "claudio-bridge",
+  "version": "1.0.0",
+  "description": "Local bridge between Claude CLI and the Claudio iOS app. Run `node bin/claudio.js up` to start.",
+  "main": "src/index.js",
+  "bin": {
+    "claudio": "./bin/claudio.js"
+  },
+  "files": [
+    "bin/",
+    "src/"
+  ],
+  "scripts": {
+    "start": "node ./bin/claudio.js up",
+    "test": "node --test ./test/*.test.js"
+  },
+  "keywords": [
+    "claudio",
+    "claude",
+    "bridge",
+    "cli"
+  ],
+  "author": "Mazen Sabbagh",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "qrcode-terminal": "^0.12.0",
+    "uuid": "^13.0.0",
+    "ws": "^8.19.0"
+  }
+}
